@@ -1,14 +1,9 @@
-\# Kalkulator Sederhana
+# Kalkulator Sederhana
 
+Proyek latihan praktikum Git.
 
+## Cara Menjalankan
 
-Proyek praktikum Git dan GitHub menggunakan Python.
-
-
-
-\## Fitur
-
-\- Penjumlahan
-
-Dibuat oleh: Iinapriani
-
+```
+python3 kalkulator.py
+```
