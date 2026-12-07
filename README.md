@@ -10,3 +10,5 @@ Proyek praktikum Git dan GitHub menggunakan Python.
 
 \- Penjumlahan
 
+Dibuat oleh: Iinapriani
+
