@@ -13,4 +13,4 @@ python3 kalkulator.py
 ## Penulis
 
 - Iin Apriani
-- NIM: 105841102224
+- NIM: 105841102224Latihan merge no-ff
