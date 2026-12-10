@@ -14,3 +14,4 @@ python3 kalkulator.py
 
 - Iin Apriani
 - NIM: 105841102224Latihan merge no-ff
+- Perpangkatan
