@@ -1,6 +1,7 @@
 # Kalkulator Sederhana
 
-Proyek kalkulator sederhana yang dibuat oleh Budi.
+Proyek kalkulator sederhana yang dibuat oleh Budi dan Siti.
+
 
 ## Cara Menjalankan
 
