@@ -1,6 +1,6 @@
 # Kalkulator Sederhana
 
-Proyek latihan praktikum Git (kelompok Informatika).
+Proyek kalkulator sederhana yang dibuat oleh Budi.
 
 ## Cara Menjalankan
 
