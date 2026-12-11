@@ -1,5 +1,5 @@
 # kalkulator.py - Kalkulator sederhana
-from utilitas import format_hasil, pangkat
+from utilitas import format_hasil, pangkat, modulus
 
 
 def tambah(a, b):
@@ -36,4 +36,6 @@ if __name__ == "__main__":
     print(format_hasil(":", 8, 2, bagi(8, 2)))
     print("Nilai maksimum dari 10 dan 20 =", maksimum(10, 20))
     print(format_hasil("^", 2, 10, pangkat(2, 10)))
+    print(format_hasil("%", 17, 5, modulus(17, 5)))
     print("akar 16 =", akar(16))
+
