@@ -5,5 +5,7 @@ def pangkat(a, b):
     return a ** b
 # Penulis: Budi Santoso
 def modulus(a, b):
+    if b == 0:
+       return "Error: modulus dengan nol"
     return a % b
 
