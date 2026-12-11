@@ -19,6 +19,10 @@ def bagi(a, b):
         return "Error: pembagian dengan nol"
     return round(a / b, 2)
 
+def akar(a):
+    if a < 0:
+       return "Error: akar bilangan negatif"
+    return round(a ** 0.5, 2)
 
 def maksimum(a, b):
     return max(a, b)
@@ -33,3 +37,5 @@ if __name__ == "__main__":
     print("Nilai maksimum dari 10 dan 20 =", maksimum(10, 20))
     print(format_hasil("^", 2, 10, pangkat(2, 10)))
     print(format_hasil("%", 17, 5, modulus(17, 5)))
+    print("akar 16 =", akar(16))
+
